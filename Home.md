@@ -14,6 +14,10 @@ Data received from the connected serial device is displayed in three different w
 
 ![Received data](https://github.com/whitestone-no/open-serial-port-monitor/blob/master/images/wiki/2016-01-30_ReceiveWindow.png)
 
+### Scrolling
+
+Open Serial Port Monitor automatically scrolls to the last received data. If you continuously receive a lot of data and you try to scroll to the top it will jump to the bottom again almost instantly. To prevent this turn of `Autoscroll` in the `View` menu.
+
 ## Sending data
 
 Data can be sent to the serial device in two ways. Below you will find both described.
@@ -36,7 +40,3 @@ When you are sending data in `Hex` mode, the data you put in the input field wil
 The following screenshot sends the same data as in the previous screenshot, but as hexadecimal data instead.
 
 ![Send data as text](https://github.com/whitestone-no/open-serial-port-monitor/blob/master/images/wiki/2016-01-30_SendWindowHex.png)
-
-### Scrolling
-
-Open Serial Port Monitor automatically scrolls to the last received data. If you continuously receive a lot of data and you try to scroll to the top it will jump to the bottom again almost instantly. To prevent this turn of `Autoscroll` in the `View` menu.
