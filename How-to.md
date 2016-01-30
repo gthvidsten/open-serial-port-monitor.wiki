@@ -29,3 +29,10 @@ Line feed | `\\n`
 See the following screenshot for an example
 
 ![Send data as text](https://github.com/whitestone-no/open-serial-port-monitor/blob/master/images/wiki/2016-01-30_SendWindowText.png)
+
+### Hexadecimal (raw) mode
+When you are sending data in `Hex` mode, the data you put in the input field will be sent as raw values to the serial device. You are only allowed to use hexadecimal values ranging from 00 to FF (0 - 255 in decimal). If you use any invalid values the `Send` button will be disabled.
+
+The following screenshot sends the same data as in the previous screenshot, but as hexadecimal data instead.
+
+![Send data as text](https://github.com/whitestone-no/open-serial-port-monitor/blob/master/images/wiki/2016-01-30_SendWindowHex.png)
